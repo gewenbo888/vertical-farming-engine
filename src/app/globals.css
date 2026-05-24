@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #04080a;
+  --leaf: #37e08a;
+  --spectrum: #c46bff;
+  --aqua: #2ad2dd;
+  --solar: #f5b329;
+  --ghost: #e4efe9;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ink);
+  color: var(--ghost);
+}
+
+body {
+  background-color: #04080a;
+  background-image:
+    radial-gradient(ellipse 1100px 620px at 12% -10%, rgba(55, 224, 138, 0.14), transparent 60%),
+    radial-gradient(ellipse 960px 540px at 92% 2%, rgba(196, 107, 255, 0.10), transparent 62%),
+    radial-gradient(ellipse 1280px 760px at 50% 124%, rgba(42, 210, 221, 0.10), transparent 60%);
+  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.004em;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: rgba(55, 224, 138, 0.38); color: #f3f9f6; }
+
+/* clean geometric display — the typeface of a climate-control surface */
+.display { font-family: "Sora", ui-sans-serif, system-ui, sans-serif; font-weight: 600; letter-spacing: -0.018em; }
+.zh { font-family: "Noto Sans SC", sans-serif; font-weight: 500; letter-spacing: 0; }
+.label-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: 0.26em; text-transform: uppercase; font-size: 0.62rem; color: #a6f8cf;
+}
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* luminous interface text — the glow of grow-lights on living tissue */
+.leaf-text {
+  color: #b9f7d6;
+  text-shadow: 0 0 24px rgba(55, 224, 138, 0.6), 0 0 70px rgba(21, 168, 102, 0.32);
+}
+.spectrum-text {
+  color: #e3c3ff;
+  text-shadow: 0 0 22px rgba(196, 107, 255, 0.55);
+}
+.aqua-text {
+  color: #b6f4f8;
+  text-shadow: 0 0 22px rgba(42, 210, 221, 0.5);
+}
+.solar-text {
+  color: #ffe49a;
+  text-shadow: 0 0 22px rgba(245, 179, 41, 0.55);
+}
+
+/* holographic panel — a frosted grow-chamber glass layer floating over the substrate */
+.holo {
+  background: linear-gradient(155deg, rgba(16, 32, 28, 0.62), rgba(6, 12, 12, 0.92));
+  border: 1px solid rgba(166, 248, 207, 0.12);
+  backdrop-filter: blur(11px);
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.holo:hover { border-color: rgba(55, 224, 138, 0.42); box-shadow: 0 0 44px -16px rgba(55, 224, 138, 0.5); }
+
+/* terminal panel — a sharper farm-OS console surface */
+.terminal {
+  background: linear-gradient(180deg, rgba(13, 23, 21, 0.92), rgba(6, 12, 12, 0.97));
+  border: 1px solid rgba(166, 248, 207, 0.14);
+  box-shadow: inset 0 1px 0 rgba(166, 248, 207, 0.06);
+}
+
+/* spectrum divider — leaf → aqua → spectrum (the full grow signal) */
+.rule-leaf {
+  background: linear-gradient(90deg, transparent, rgba(55,224,138,0.7) 16%, rgba(42,210,221,0.5) 50%, rgba(196,107,255,0.5) 84%, transparent);
+}
+
+/* faint hydroponic-rack grid backdrop — the graph paper of a spec sheet */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(166, 248, 207, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(166, 248, 207, 0.04) 1px, transparent 1px);
+  background-size: 46px 46px;
+}
+.grid-fine {
+  background-image:
+    linear-gradient(rgba(166, 248, 207, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(166, 248, 207, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* animated dash flow — nutrient solution moving through a feed line */
+@keyframes flow { to { stroke-dashoffset: -36; } }
+.flow { stroke-dasharray: 4 8; animation: flow 1.4s linear infinite; }
+
+@keyframes pulseGlow { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+.pulse { animation: pulseGlow 2.4s ease-in-out infinite; }
+
+@keyframes drift { 0% { transform: translateY(0); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0); } }
+.drift { animation: drift 7s ease-in-out infinite; }
+
+/* a leaf unfurling / a plant rising from the tray */
+@keyframes growUp { from { transform: scaleY(0); opacity: 0; } to { transform: scaleY(1); opacity: 1; } }
+.grow-up { transform-origin: bottom center; animation: growUp 1.1s cubic-bezier(0.2,0.7,0.2,1) both; }
+
+@keyframes riseIn { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.rise-in { animation: riseIn 0.9s cubic-bezier(0.2,0.7,0.2,1) both; }
+.lang-fade { animation: riseIn 0.42s ease both; }
+
+/* scanning console ticker */
+@keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.ticker { animation: ticker 42s linear infinite; }
+
+/* slow rotation for circulation loops / orbital systems */
+@keyframes spinslow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spinslow 24s linear infinite; transform-origin: center; }
+@keyframes spinrev { to { transform: rotate(-360deg); } }
+.spin-rev { animation: spinrev 30s linear infinite; transform-origin: center; }
+
+/* photoperiod sweep — a grow-light bar passing over a tray */
+@keyframes scan { 0% { transform: translateY(-100%); } 100% { transform: translateY(900%); } }
+.scan { animation: scan 5s linear infinite; }
+
+/* shimmer pass for luminous edges */
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+.shimmer {
+  background: linear-gradient(100deg, transparent 30%, rgba(166,248,207,0.5) 50%, transparent 70%);
+  background-size: 200% 100%;
+  animation: shimmer 3.4s linear infinite;
+}
+
+/* blinking caret */
+@keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+.caret { animation: blink 1s step-end infinite; }
+
+/* slow breathing for photosynthetic glow */
+@keyframes breathe { 0%,100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.04); } }
+.breathe { animation: breathe 4s ease-in-out infinite; }
+
+::-webkit-scrollbar { width: 10px; background: #04080a; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #142228, #1d3138); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #15a866; }

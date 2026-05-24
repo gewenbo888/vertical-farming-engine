@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#04080a"/>
+  <rect x="4.5" y="4.5" width="23" height="23" rx="5.5" fill="none" stroke="#15a866" stroke-width="1.1" opacity="0.7"/>
+  <!-- grow-light bar -->
+  <line x1="8" y1="8.5" x2="24" y2="8.5" stroke="#c46bff" stroke-width="1.4" opacity="0.9"/>
+  <!-- stacked grow trays / nutrient lines -->
+  <line x1="8" y1="24" x2="24" y2="24" stroke="#2ad2dd" stroke-width="1.2" opacity="0.85"/>
+  <!-- central rising stem -->
+  <path d="M16 24 L16 13" stroke="#37e08a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <!-- two leaves -->
+  <path d="M16 18 C12.5 17.5 11 15 11.5 12.5 C14.5 13 16 15 16 18 Z" fill="#37e08a"/>
+  <path d="M16 16 C19.5 15.5 21 13 20.5 10.5 C17.5 11 16 13 16 16 Z" fill="#6cf0ad"/>
+  <!-- photon falling onto the canopy -->
+  <circle cx="16" cy="11" r="1.5" fill="#ecceff"/>
+</svg>

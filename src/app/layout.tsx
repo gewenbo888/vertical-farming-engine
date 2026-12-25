@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import SovereignFunnel from "./SovereignFunnel";
 import Script from "next/script";
 
 const TITLE_EN =
@@ -83,6 +84,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-ink-950 text-ghost-100 antialiased">
         {children}
         <Script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" strategy="afterInteractive" />
+        <SovereignFunnel />
       </body>
     </html>
   );

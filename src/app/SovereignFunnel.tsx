@@ -22,11 +22,11 @@ export default function SovereignFunnel() {
         Stop Losing $400+/mo on 12% Platform Fees · 别再让平台抽成吞噬你的现金流
       </h2>
       <p style={{ fontSize: "14px", lineHeight: 1.6, opacity: 0.85, maxWidth: "780px", margin: "0 0 16px" }}>
-        79 live MCP/x402 APIs &amp; 77 self-hosted kits ($59 vs $1,663) + 180k-word Reality Sovereignty OS ($29 / ¥99). Direct settlement with 0% platform cut.
+        83 live MCP/x402 APIs &amp; 81 self-hosted kits ($59 vs $1,739 — save $1,680) + 180k-word Reality Sovereignty OS ($29 / ¥99). Direct settlement with 0% platform cut.
       </p>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "12px", marginBottom: "14px" }}>
         <a
-          href="https://psyverse.fun/pay?src=vertical-farming-engine"
+          href="https://psyverse.fun/pay?src=vertical-farming-engine&sku=master"
           target="_blank"
           rel="noopener noreferrer"
           style={{ display: "block", padding: "12px 14px", border: "1px solid rgba(148, 163, 184, 0.34)", borderRadius: "12px", textDecoration: "none", color: "#f8fafc" }}
@@ -39,16 +39,16 @@ export default function SovereignFunnel() {
           </div>
         </a>
         <a
-          href="https://sovereign-ai.psyverse.fun/?src=vertical-farming-engine"
+          href="https://psyverse.fun/pay?src=vertical-farming-engine&sku=sovereign-ai#arsenal"
           target="_blank"
           rel="noopener noreferrer"
           style={{ display: "block", padding: "12px 14px", border: "1px solid rgba(148, 163, 184, 0.34)", borderRadius: "12px", textDecoration: "none", color: "#f8fafc" }}
         >
           <div style={{ fontFamily: "ui-monospace, monospace", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", opacity: 0.7 }}>
-            PRODUCTION BUNDLE · $59 VS $1,663
+            PRODUCTION BUNDLE · $59 VS $1,739
           </div>
           <div style={{ fontSize: "14px", fontWeight: 600, marginTop: "4px" }}>
-            79 Live x402 APIs &amp; 77 Kits →
+            83 Live x402 APIs &amp; 81 Kits →
           </div>
         </a>
         <a
@@ -67,6 +67,9 @@ export default function SovereignFunnel() {
       </div>
       <div style={{ fontFamily: "ui-monospace, monospace", fontSize: "12px", opacity: 0.8 }}>
         Direct 0%-cut settlement (Base USDC · Arbitrum · Polygon · Alipay · WeChat · PayPal): 
+        <a href="https://sovereign-ai.psyverse.fun/?src=vertical-farming-engine" target="_blank" rel="noopener noreferrer" style={{ color: "#93c5fd", textDecoration: "underline", marginRight: "12px" }}>
+          sovereign-ai.psyverse.fun
+        </a>
         <a href="https://psyverse.fun/payment?src=vertical-farming-engine" target="_blank" rel="noopener noreferrer" style={{ color: "#93c5fd", textDecoration: "underline" }}>
           psyverse.fun/payment
         </a>
